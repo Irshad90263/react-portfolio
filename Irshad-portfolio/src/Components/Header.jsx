@@ -41,8 +41,8 @@ const Header = () => {
           </span>
         </motion.div>
 
-        {/* Tablet & Desktop Navigation */}
-        <nav className="md:flex hidden space-x-8">
+        {/* Tablet & Desktop Nav */}
+        <nav className="md:flex hidden space-x-5">
           {["Home", "About", "Projects", "Experience", "Contact"].map(
             (item, index) => (
               <motion.a
