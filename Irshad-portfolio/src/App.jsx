@@ -6,7 +6,7 @@ import Header from "./Components/Header"
 import Hero from "./Components/Hero"
 import ProjectSection from "./Components/Project"
 
-import './app.css'
+import './App.css'
 
 export default function App() {
   return (
